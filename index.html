@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloques de poder — Inscripciones, disputas y memorias conectivas (2020–2025)</title>
+  <meta name="description" content="Investigación creación sobre los graffitis murales 'Nos están matando' y 'El arte no se calla' en la Comuna 5 Castilla, Medellín, Colombia (2020–2025). Doctorado en Comunicaciones y Narrativas, Universidad de Antioquia.">
+  <meta name="author" content="Víctor Hugo Jiménez Durango">
+  <meta property="og:title" content="Bloques de poder — Investigación creación">
+  <meta property="og:description" content="Inscripciones, disputas y memorias conectivas en el graffiti mural “Nos están matando” y “El arte no se calla” en Medellín, Colombia (2020–2025).">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#211915">
+
+  <!-- Fallbacks editoriales mientras se cargan fuentes locales Omtre Block y Balimo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Capas fijas de fondo con rotación entre textura-1, textura-2 y textura-3 -->
+  <div class="bg-textures" aria-hidden="true">
+    <div class="bg-texture-layer is-active" id="texLayer0" data-index="0"></div>
+    <div class="bg-texture-layer" id="texLayer1" data-index="1"></div>
+    <div class="bg-texture-layer" id="texLayer2" data-index="2"></div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- Enlace de accesibilidad -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Control flotante minimalista para las texturas de fondo (sin barra superior) -->
+  <aside class="texture-control" aria-label="Control de textura de fondo">
+    <button type="button" class="tex-btn is-active" data-tex="0" title="Textura 1: rayones y grano fino" aria-label="Activar textura 1">T1</button>
+    <button type="button" class="tex-btn" data-tex="1" title="Textura 2: concreto desgastado" aria-label="Activar textura 2">T2</button>
+    <button type="button" class="tex-btn" data-tex="2" title="Textura 3: marco fotográfico erosionado" aria-label="Activar textura 3">T3</button>
+    <button type="button" class="tex-toggle" id="texPauseBtn" aria-pressed="false" title="Pausar o reanudar rotación de fondo" aria-label="Pausar rotación de fondo">
+      <svg id="texPauseIcon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+      </svg>
+    </button>
+  </aside>
+
+  <main id="main-content" class="page-shell">
+
+    <!-- =========================================================
+         ENCABEZADO / TÍTULO PRINCIPAL: BLOQUES DE PODER
+         ========================================================= -->
+    <header class="hero" aria-label="Portada Bloques de poder">
+      <div class="hero-backdrop-words" aria-hidden="true">
+        <span>NOS ESTÁN MATANDO</span>
+        <span>EL ARTE NO SE CALLA</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="block-word">BLOQUES DE PODER</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Inscripciones, disputas y memorias conectivas en el graffiti mural
+        <span class="quote-accent">“Nos están matando”</span> y
+        <span class="quote-accent">“El arte no se calla”</span>
+        en Medellín, Colombia (2020 – 2025).
+      </p>
+
+      <!-- =========================================================
+           SECCIÓN 1: BANNER PANORÁMICO
+           ========================================================= -->
+      <figure class="banner-frame" id="bannerFrame" aria-label="Banner panorámico del ciclo muralista">
+        <div class="banner-parallax" id="bannerParallax">
+          <img id="bannerRealImg" class="banner-real-img" alt="Vista panorámica del macromural en el barrio La Paralela, Comuna 5 Castilla, Medellín" hidden>
+          <div class="banner-artwork" id="bannerArtwork" aria-hidden="true"></div>
+        </div>
+
+        <!-- Emblema circular flotante: reutiliza el ícono de Estado del arte desde MEDIA_ASSETS.partIcons.EA -->
+        <div class="emblem-badge">
+          <img id="banner-ea-icon" class="banner-icon" alt="Ícono Estado del arte — Emblema de Bloques de poder">
+        </div>
+
+        <figcaption class="banner-caption">
+          <strong>Pintar, borrar y repintar:</strong> el ciclo del conflicto (2020–2025) · Barrio La Paralela, Comuna 5 Castilla
+        </figcaption>
+      </figure>
+    </header>
+
+    <!-- =========================================================
+         SECCIÓN 2: IMÁGENES CASO (3 TARJETAS INTERACTIVAS)
+         ========================================================= -->
+    <section class="section-block" id="imagenes-caso" aria-labelledby="heading-caso">
+      <div class="section-head">
+        <h2 class="section-title" id="heading-caso">Imágenes caso</h2>
+        <p class="section-lead">Tres momentos del palimpsesto mural sobre la vía regional del barrio La Paralela. Haz clic en cada registro para abrir su narrativa completa.</p>
+      </div>
+
+      <div class="case-grid" id="caseGrid" role="list">
+        <!-- Generado dinámicamente por script.js con las 3 acciones verbatim -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 3: PARTES PRESENTACIÓN (8 MOSAICOS CON ÍCONOS SVG)
+         ========================================================= -->
+    <section class="section-block" id="partes-presentacion" aria-labelledby="heading-presentacion">
+      <div class="section-head">
+        <h2 class="section-title" id="heading-presentacion">Partes presentación</h2>
+        <p class="section-lead">Recorrido editorial por la investigación creación. Selecciona cada bloque para desplegar su contenido íntegro.</p>
+      </div>
+
+      <div class="tiles-row" role="tablist" aria-label="Secciones de la presentación" id="tilesRow">
+        <button type="button" class="part-tile is-active" role="tab" id="tab-R" aria-selected="true" aria-controls="panel-R" aria-label="Resumen" title="Resumen" data-part="R">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Resumen</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-P" aria-selected="false" aria-controls="panel-P" aria-label="Problema" title="Problema" data-part="P">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Problema</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-C" aria-selected="false" aria-controls="panel-C" aria-label="Concepto" title="Concepto" data-part="C">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Concepto</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-O" aria-selected="false" aria-controls="panel-O" aria-label="Objetivos" title="Objetivos" data-part="O">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Objetivos</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-EA" aria-selected="false" aria-controls="panel-EA" aria-label="Estado del arte" title="Estado del arte" data-part="EA">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Estado del arte</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-ME" aria-selected="false" aria-controls="panel-ME" aria-label="Marco experimental" title="Marco experimental" data-part="ME">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Marco experimental</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-MP" aria-selected="false" aria-controls="panel-MP" aria-label="Mapa de plataformas" title="Mapa de plataformas" data-part="MP">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Mapa de plataformas</span>
+        </button>
+        <button type="button" class="part-tile" role="tab" id="tab-EW" aria-selected="false" aria-controls="panel-EW" aria-label="Ecosistema web" title="Ecosistema web" data-part="EW">
+          <img class="tile-icon" alt="" aria-hidden="true">
+          <span class="tile-label">Ecosistema web</span>
+        </button>
+      </div>
+
+      <div class="presentation-stage" id="presentationStage">
+        <!-- Paneles R .. EW renderizados y conmutados desde script.js -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 4: VIDEO EXPERIMENTAL
+         ========================================================= -->
+    <section class="section-block" id="video-experimental" aria-labelledby="heading-video">
+      <div class="section-head">
+        <h2 class="section-title" id="heading-video">Video experimental</h2>
+        <p class="section-lead">Pieza audiovisual sobre la dinámica material del muro: aparecer, ser borrado y volver a ser inscrito.</p>
+      </div>
+
+      <div class="video-frame" id="videoFrame">
+        <!-- Contenedor listo para intercambiar a YouTube/Vimeo o archivo .mp4 local -->
+        <div class="video-external-mount" id="videoExternalMount" hidden></div>
+
+        <!-- Pieza experimental procedural en HTML5 Canvas (fallback si experimentalVideo queda vacío) -->
+        <div class="video-canvas-wrap" id="videoCanvasWrap">
+          <canvas id="expVideoCanvas" width="1280" height="580" aria-label="Animación experimental del ciclo pintar, borrar y repintar"></canvas>
+          <div class="video-hud">
+            <div class="video-phases" role="group" aria-label="Fases del ciclo">
+              <button type="button" class="phase-btn is-active" data-phase="0">Pintar · 2020</button>
+              <button type="button" class="phase-btn" data-phase="1">Borrar · 2024</button>
+              <button type="button" class="phase-btn" data-phase="2">Repintar · 2025</button>
+            </div>
+            <div class="video-actions">
+              <button type="button" class="hud-btn" id="videoPlayBtn" aria-pressed="false" aria-label="Pausar animación">Pausar</button>
+              <button type="button" class="hud-btn" id="videoFullscreenBtn" aria-label="Pantalla completa">Pantalla completa</button>
+            </div>
+          </div>
+          <div class="video-timeline" aria-hidden="true">
+            <div class="video-timeline-fill" id="videoTimelineFill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 5: GALERÍA FOTOS (ACORDEÓN DE FRANJAS VERTICALES)
+         ========================================================= -->
+    <section class="section-block" id="galeria-fotos" aria-labelledby="heading-galeria">
+      <div class="section-head section-head--row">
+        <div>
+          <h2 class="section-title" id="heading-galeria">Galería fotos</h2>
+          <p class="section-lead">Archivo visual en láminas verticales expandibles. Selecciona cualquier franja para abrir el registro central.</p>
+        </div>
+        <div class="gallery-counter" aria-live="polite">
+          <span id="galleryIndexLabel">04</span> / <span id="galleryTotalLabel">09</span>
+        </div>
+      </div>
+
+      <div class="slat-gallery" id="slatGallery" role="region" aria-label="Galería fotográfica en franjas verticales">
+        <!-- Generado dinámicamente desde script.js -->
+      </div>
+
+      <div class="gallery-meta-bar">
+        <div class="gallery-caption-text">
+          <strong id="galleryActiveTitle"></strong>
+          <span id="galleryActiveDesc"></span>
+        </div>
+        <button type="button" class="btn-outline-yellow" id="galleryOpenLightboxBtn">Ampliar lámina</button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 6: DESCARGAS (PDF / PPT / PASACALLES) Y CRÉDITOS
+         ========================================================= -->
+    <footer class="closing-grid" id="descargas-creditos" aria-label="Descargas y créditos">
+      <!-- Columna izquierda: Botones con siluetas fieles al boceto -->
+      <section class="downloads-col" aria-labelledby="heading-descargas">
+        <h2 class="section-title section-title--compact" id="heading-descargas">Descargas</h2>
+
+        <!-- Botón principal bloque: Descarga PDF -->
+        <a href="#descarga-pdf" class="dl-pdf-btn" id="dlPdfBtn" data-dl-key="pdf" download>
+          <span class="dl-pdf-kicker">Documento digital</span>
+          <span class="dl-pdf-main">Botón descarga PDF</span>
+        </a>
+
+        <!-- Fila inferior: PPT (cartel angulado) + Pasacalles (pendón ondulado) -->
+        <div class="dl-secondary-row">
+          <a href="#descarga-ppt" class="dl-ppt-btn" id="dlPptBtn" data-dl-key="ppt" download aria-label="Descargar presentación PPT">
+            <svg viewBox="0 0 220 96" class="dl-shape-svg" aria-hidden="true">
+              <polygon points="10,16 206,6 212,78 18,90" fill="#211915" stroke="#feee00" stroke-width="5"/>
+              <polygon points="18,22 198,13 203,72 25,82" fill="none" stroke="#831a1e" stroke-width="3"/>
+            </svg>
+            <span class="dl-shape-label dl-shape-label--ppt">PPT</span>
+          </a>
+
+          <a href="#descarga-pasacalles" class="dl-pasacalles-btn" id="dlPasacallesBtn" data-dl-key="pasacalles" download aria-label="Descargar Pasacalles gráfico">
+            <svg viewBox="0 0 300 108" class="dl-shape-svg" aria-hidden="true">
+              <!-- Cuerdas de agarre -->
+              <line x1="2" y1="26" x2="26" y2="30" stroke="#f2ede2" stroke-width="2.5"/>
+              <line x1="2" y1="78" x2="26" y2="72" stroke="#f2ede2" stroke-width="2.5"/>
+              <line x1="274" y1="28" x2="298" y2="22" stroke="#f2ede2" stroke-width="2.5"/>
+              <line x1="274" y1="74" x2="298" y2="82" stroke="#f2ede2" stroke-width="2.5"/>
+              <!-- Sombra del pasacalles -->
+              <path d="M24,26 C92,4 198,52 276,22 L274,78 C196,106 94,58 22,82 Z" fill="#831a1e" transform="translate(5,6)"/>
+              <!-- Tela ondulada del pasacalles -->
+              <path d="M24,26 C92,4 198,52 276,22 L274,78 C196,106 94,58 22,82 Z" fill="#feee00" stroke="#211915" stroke-width="5"/>
+              <!-- Ojales -->
+              <circle cx="32" cy="34" r="3.5" fill="#211915"/>
+              <circle cx="31" cy="72" r="3.5" fill="#211915"/>
+              <circle cx="267" cy="30" r="3.5" fill="#211915"/>
+              <circle cx="266" cy="68" r="3.5" fill="#211915"/>
+            </svg>
+            <span class="dl-shape-label dl-shape-label--pasacalles">Pasacalles</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Columna derecha: Créditos completos y logos SVG institucionales en HTML -->
+      <section class="credits-col" aria-labelledby="heading-creditos">
+        <h2 class="section-title section-title--compact" id="heading-creditos">Créditos</h2>
+
+        <div class="credits-body">
+          <p class="credits-program">
+            <strong>Doctorado en Comunicaciones y Narrativas</strong><br>
+            Facultad de Comunicaciones y Filología<br>
+            Universidad de Antioquia
+          </p>
+
+          <dl class="credits-dl">
+            <div class="credits-dl-full">
+              <dt>Título</dt>
+              <dd>Bloques de poder. Inscripciones, disputas y memorias conectivas en el graffiti mural “Nos están matando” y “El arte no se calla” en Medellín, Colombia (2020 – 2025).</dd>
+            </div>
+            <div>
+              <dt>Estudiante</dt>
+              <dd>Víctor Hugo Jiménez Durango</dd>
+            </div>
+            <div>
+              <dt>Lugar</dt>
+              <dd>Barrio La Paralela, Comuna 5 Castilla, Medellín, Antioquia, Colombia</dd>
+            </div>
+            <div>
+              <dt>Asesoras</dt>
+              <dd>Ana María López Carmona – Paula Andrea Barreiro Posada</dd>
+            </div>
+            <div>
+              <dt>Tipo de trabajo</dt>
+              <dd>Investigación creación</dd>
+            </div>
+            <!-- Dos personas adicionales (ajusta nombres/roles si corresponde a otros colaboradores) -->
+            <div>
+              <dt>Ilustraciones y Diseño Gráfico</dt>
+              <dd>Alexis Quintero Bolívar</dd>
+            </div>
+            <div>
+              <dt>Desarrollo digital</dt>
+              <dd>Cristian Esteban Jiménez Durango</dd>
+            </div>
+            <div>
+              <dt>Rango temporal del doctorado</dt>
+              <dd>2026–2029</dd>
+            </div>
+            <div>
+              <dt>Contacto</dt>
+              <dd>
+                <a href="mailto:victorh.jimenez@udea.edu.co">victorh.jimenez@udea.edu.co</a><br>
+                <a href="mailto:3barbas@gmail.com">3barbas@gmail.com</a>
+              </dd>
+            </div>
+          </dl>
+
+          <!-- 7 íconos SVG institucionales (integrados desde bloques-de-poder-institution-icons.zip; heredan currentColor) -->
+          <div class="institutional-marks" aria-label="Instituciones y proyectos participantes">
+            <a class="mark-item" href="https://www.udea.edu.co" target="_blank" rel="noopener noreferrer">
+              <svg class="institution-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-udea">
+                <title id="title-udea">Universidad de Antioquia</title>
+                <polygon points="24,8 8,16 40,16" />
+                <line x1="10" y1="19" x2="38" y2="19" />
+                <line x1="15" y1="19" x2="15" y2="33" />
+                <line x1="24" y1="19" x2="24" y2="33" />
+                <line x1="33" y1="19" x2="33" y2="33" />
+                <path d="M9 36h30" />
+                <path d="M12 40h24" />
+                <circle cx="24" cy="13" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="mark-label">Universidad de Antioquia</span>
+            </a>
+            <div class="mark-item">
+              <svg class="institution-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-rememora">
+                <title id="title-rememora">Rememora</title>
+                <polygon points="24,9 40,17 24,25 8,17" />
+                <polyline points="8,24 24,32 40,24" />
+                <polyline points="8,31 24,39 40,31" />
+                <circle cx="24" cy="17" r="2" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="mark-label">Rememora</span>
+            </div>
+            <div class="mark-item">
+              <svg class="institution-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-lab">
+                <title id="title-lab">Laboratorio indisciplinar de experimentación</title>
+                <circle cx="24" cy="24" r="19" stroke-width="1.5" stroke-dasharray="3.2 4" />
+                <line x1="19.5" y1="14" x2="28.5" y2="14" />
+                <path d="M21 14v7l-6.8 10.5a2.2 2.2 0 0 0 1.85 3.5h15.9a2.2 2.2 0 0 0 1.85-3.5L27 21v-7" />
+                <line x1="17.5" y1="28.5" x2="30.5" y2="28.5" />
+                <circle cx="21.5" cy="31.8" r="1" fill="currentColor" stroke="none" />
+                <circle cx="26.5" cy="25.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="mark-label">Laboratorio indisciplinar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </footer>
+  </main>
+
+  <!-- Modal Lightbox compartido para Imágenes caso y Galería fotos -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar ventana">&times;</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-info">
+        <span class="lightbox-tag" id="lightboxTag"></span>
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+        <div class="lightbox-nav">
+          <button type="button" class="hud-btn" id="lightboxPrev" aria-label="Anterior">← Anterior</button>
+          <button type="button" class="hud-btn" id="lightboxNext" aria-label="Siguiente">Siguiente →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificación sutil para archivos locales pendientes de enlace -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="/src/script.js"></script>
+</body>
+</html>
